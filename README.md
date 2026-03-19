@@ -9,7 +9,7 @@ Focused on building intelligent systems and end-to-end ML pipelines. Constantly 
 
 ## 🚀 Featured Projects
 
-### ⚓ **[Titanic Survival Prediction](https://github.com/sav-git/titanik_survival)**
+### ⚓ **[Titanic Survival Prediction](https://github.com/sav-git/titanic_survival)**
 An end-to-end machine learning pipeline predicting passenger survival on the Titanic.
 - **Tech Stack:** Python, Scikit-learn, Pandas, Matplotlib
 - **Key Features:** Comprehensive EDA, feature engineering, multiple model comparison (Logistic Regression, SVM, Random Forest).
